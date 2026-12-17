@@ -1732,6 +1732,40 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@czekaj/react-native-pdf417@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@czekaj/react-native-pdf417@workspace:."
+  dependencies:
+    "@commitlint/config-conventional": ^19.8.1
+    "@eslint/compat": ^1.3.2
+    "@eslint/eslintrc": ^3.3.1
+    "@eslint/js": ^9.35.0
+    "@evilmartians/lefthook": ^1.12.3
+    "@react-native-community/cli": 20.0.1
+    "@react-native/babel-preset": 0.81.1
+    "@react-native/eslint-config": ^0.81.1
+    "@release-it/conventional-changelog": ^10.0.1
+    "@types/jest": ^29.5.14
+    "@types/react": ^19.1.0
+    commitlint: ^19.8.1
+    del-cli: ^6.0.0
+    eslint: ^9.35.0
+    eslint-config-prettier: ^10.1.8
+    eslint-plugin-prettier: ^5.5.4
+    jest: ^29.7.0
+    prettier: ^3.6.2
+    react: 19.1.0
+    react-native: 0.81.1
+    react-native-builder-bob: ^0.40.14
+    release-it: ^19.0.4
+    turbo: ^2.5.6
+    typescript: ^5.9.2
+  peerDependencies:
+    react: "*"
+    react-native: "*"
+  languageName: unknown
+  linkType: soft
+
 "@eslint-community/eslint-utils@npm:^4.2.0, @eslint-community/eslint-utils@npm:^4.4.0, @eslint-community/eslint-utils@npm:^4.8.0":
   version: 4.9.0
   resolution: "@eslint-community/eslint-utils@npm:4.9.0"
@@ -3310,40 +3344,6 @@ __metadata:
   checksum: 9073000e1d3b78bb9a1209ecc5c8795e6ff4e1eba4385a39bd639a441d25415163d0044ecd10e962024a22744ce680af3bac4b7721871c5790e1bf490f9b8cab
   languageName: node
   linkType: hard
-
-"@reeq/react-native-pdf417@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "@reeq/react-native-pdf417@workspace:."
-  dependencies:
-    "@commitlint/config-conventional": ^19.8.1
-    "@eslint/compat": ^1.3.2
-    "@eslint/eslintrc": ^3.3.1
-    "@eslint/js": ^9.35.0
-    "@evilmartians/lefthook": ^1.12.3
-    "@react-native-community/cli": 20.0.1
-    "@react-native/babel-preset": 0.81.1
-    "@react-native/eslint-config": ^0.81.1
-    "@release-it/conventional-changelog": ^10.0.1
-    "@types/jest": ^29.5.14
-    "@types/react": ^19.1.0
-    commitlint: ^19.8.1
-    del-cli: ^6.0.0
-    eslint: ^9.35.0
-    eslint-config-prettier: ^10.1.8
-    eslint-plugin-prettier: ^5.5.4
-    jest: ^29.7.0
-    prettier: ^3.6.2
-    react: 19.1.0
-    react-native: 0.81.1
-    react-native-builder-bob: ^0.40.14
-    release-it: ^19.0.4
-    turbo: ^2.5.6
-    typescript: ^5.9.2
-  peerDependencies:
-    react: "*"
-    react-native: "*"
-  languageName: unknown
-  linkType: soft
 
 "@release-it/conventional-changelog@npm:^10.0.1":
   version: 10.0.1

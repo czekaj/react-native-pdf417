@@ -8,6 +8,7 @@ import android.widget.ImageView
 import androidx.appcompat.widget.AppCompatImageView
 import com.facebook.react.uimanager.ThemedReactContext
 import com.google.zxing.BarcodeFormat
+import com.google.zxing.EncodeHintType
 import androidx.core.graphics.set
 import androidx.core.graphics.createBitmap
 
@@ -19,6 +20,8 @@ class Pdf417View : ViewGroup {
   private var matrixHeight: Int = 144
   private var matrixWidth: Int = 420
   private var text: String? = null
+  private var rows: Int? = null
+  private var errorCorrectionLevel: Int? = null
 
   constructor(context: Context?) : super(context) {
     configureComponent()
@@ -57,13 +60,25 @@ class Pdf417View : ViewGroup {
   fun setText(text: String) {
     this.text = text
   }
+  
+  fun setRows(rows: Int) {
+    this.rows = rows
+  }
+  
+  fun setErrorCorrectionLevel(errorCorrectionLevel: Int) {
+    this.errorCorrectionLevel = errorCorrectionLevel
+  }
 
   fun render() {
     text?.let { barcodeText ->
       barcodeImage.setImageDrawable(null)
 
       Thread {
-        val matrix = barcodeWriter.encode(barcodeText, BarcodeFormat.PDF_417, matrixWidth, matrixHeight)
+        val hints = HashMap<EncodeHintType, Any>()
+        rows?.let { hints[EncodeHintType.PDF417_DIMENSIONS] = com.google.zxing.pdf417.encoder.Dimensions(0, 0, it, it) }
+        errorCorrectionLevel?.let { hints[EncodeHintType.ERROR_CORRECTION] = it }
+        
+        val matrix = barcodeWriter.encode(barcodeText, BarcodeFormat.PDF_417, matrixWidth, matrixHeight, hints)
         val bitmap: Bitmap = createBitmap(matrix.width, matrix.height)
 
         for (x in 0 until matrix.width) {

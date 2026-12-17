@@ -41,6 +41,16 @@ class Pdf417ViewManager : SimpleViewManager<Pdf417View>(),
     }
     view?.setText(text)
   }
+  
+  @ReactProp(name = "rows")
+  override fun setRows(view: Pdf417View?, rows: Int) {
+    view?.setRows(rows)
+  }
+  
+  @ReactProp(name = "errorCorrectionLevel")
+  override fun setErrorCorrectionLevel(view: Pdf417View?, errorCorrectionLevel: Int) {
+    view?.setErrorCorrectionLevel(errorCorrectionLevel)
+  }
 
   companion object {
     const val NAME = "Pdf417View"

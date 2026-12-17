@@ -45,6 +45,16 @@ using namespace facebook::react;
     NSString *newText = [NSString stringWithUTF8String:newViewProps.text.c_str()];
     [_renderer setText:newText];
   }
+  
+  if (oldViewProps.rows != newViewProps.rows) {
+    NSNumber *rows = newViewProps.rows ? @(newViewProps.rows) : nil;
+    [_renderer setRows:rows];
+  }
+  
+  if (oldViewProps.errorCorrectionLevel != newViewProps.errorCorrectionLevel) {
+    NSNumber *level = newViewProps.errorCorrectionLevel ? @(newViewProps.errorCorrectionLevel) : nil;
+    [_renderer setErrorCorrectionLevel:level];
+  }
 
   [super updateProps:props oldProps:oldProps];
 }
